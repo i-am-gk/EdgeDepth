@@ -37,12 +37,18 @@ function Pareto({ variants }: { variants: Variant[] }) {
         <text x="48" y="20" fontSize="10" textAnchor="end" fill="#475569">{fmt(y1, 0)}</text>
         <text x="230" y="255" textAnchor="middle" fontSize="11" fill="#475569">Model size (MB)</text>
         <text x="16" y="120" textAnchor="middle" fontSize="11" fill="#475569" transform="rotate(-90 16 120)">Mean latency (ms)</text>
-        {pts.map((v) => (
-          <g key={v.id}>
-            <circle cx={X(v.size_mb!)} cy={Y(v.latency_ms!.mean!)} r="6" fill="#0f766e" />
-            <text x={X(v.size_mb!) + 9} y={Y(v.latency_ms!.mean!) + 4} fontSize="11">{v.label}</text>
-          </g>
-        ))}
+        {pts.map((v) => {
+          const cx = X(v.size_mb!), cy = Y(v.latency_ms!.mean!);
+          const right = cx > 300;
+          const dy = v.id.includes("pytorch") ? -10 : v.id.includes("litert") ? 16 : 4;
+          const short = v.label.replace("ONNX ", "").replace("PyTorch ", "PyTorch ");
+          return (
+            <g key={v.id}>
+              <circle cx={cx} cy={cy} r="6" fill="#0f766e" />
+              <text x={right ? cx - 9 : cx + 9} y={cy + dy} fontSize="11" textAnchor={right ? "end" : "start"}>{short}</text>
+            </g>
+          );
+        })}
       </svg>
     </figure>
   );
@@ -55,7 +61,11 @@ function Fidelity({ variants }: { variants: Variant[] }) {
   return (
     <figure className="border border-slate-300 bg-white p-4">
       <figcaption className="sans text-sm font-semibold mb-2">Figure 2 · Compression fidelity vs FP32 teacher</figcaption>
-      <svg viewBox="0 0 420 260" className="w-full" role="img">
+      <div className="sans text-xs flex gap-4 mb-1">
+        <span><span className="inline-block w-2.5 h-2.5 mr-1" style={{ background: "#0f766e" }} />SSIM</span>
+        <span><span className="inline-block w-2.5 h-2.5 mr-1" style={{ background: "#334155" }} />Sobel corr.</span>
+      </div>
+      <svg viewBox="0 0 420 300" className="w-full" role="img">
         <line x1="55" y1="15" x2="55" y2="220" stroke="#64748b" />
         <line x1="55" y1="220" x2="405" y2="220" stroke="#64748b" />
         {[0, 0.5, 1].map((t) => (
@@ -70,13 +80,11 @@ function Fidelity({ variants }: { variants: Variant[] }) {
             <g key={v.id}>
               {v.fidelity?.ssim != null && <rect x={gx} y={220 - v.fidelity.ssim * 205} width={bw} height={v.fidelity.ssim * 205} fill="#0f766e" />}
               {v.fidelity?.sobel_corr != null && <rect x={gx + bw + 3} y={220 - v.fidelity.sobel_corr * 205} width={bw} height={v.fidelity.sobel_corr * 205} fill="#334155" />}
-              <text x={gx + bw} y="238" fontSize="10" textAnchor="middle">{v.label}</text>
+              <text x={gx + bw} y="232" fontSize="10" textAnchor="end" transform={`rotate(-32 ${gx + bw} 232)`}>{v.label}</text>
             </g>
           );
         })}
-        <rect x="250" y="18" width="10" height="10" fill="#0f766e" /><text x="264" y="27" fontSize="10">SSIM</text>
-        <rect x="310" y="18" width="10" height="10" fill="#334155" /><text x="324" y="27" fontSize="10">Sobel corr.</text>
-        <text x="230" y="255" textAnchor="middle" fontSize="11" fill="#475569">Variant (drift vs FP32, not LiDAR truth)</text>
+        <text x="230" y="294" textAnchor="middle" fontSize="11" fill="#475569">Variant (drift vs FP32, not LiDAR truth)</text>
       </svg>
     </figure>
   );

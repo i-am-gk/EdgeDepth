@@ -3,9 +3,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](ml_pipeline/requirements.txt)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black.svg)](web/)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black.svg)](__VERCEL_URL__)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black.svg)](https://edgedepth.vercel.app)
 
-**Live interactive showcase:** __VERCEL_URL__ ·
+**Live interactive showcase:** https://edgedepth.vercel.app ·
 **Repository:** https://github.com/i-am-gk/EdgeDepth ·
 **Author:** Ghani Abdul Rehman Khan ([@i-am-gk](https://github.com/i-am-gk))
 
