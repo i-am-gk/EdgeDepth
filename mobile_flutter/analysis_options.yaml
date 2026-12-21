@@ -1,0 +1,24 @@
+# Hand-written analyzer config (no flutter_lints dependency, so this
+# scaffold resolves on a wider range of Flutter SDK versions).
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    - avoid_print
+    - avoid_unnecessary_containers
+    - camel_case_types
+    - constant_identifier_names
+    - curly_braces_in_flow_control_structures
+    - prefer_const_constructors
+    - prefer_final_fields
+    - prefer_final_locals
+    - prefer_single_quotes
+    - unnecessary_this
+    - use_key_in_widget_constructors
+    - use_super_parameters

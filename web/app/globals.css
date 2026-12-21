@@ -1,0 +1,10 @@
+@import "tailwindcss";
+:root{--ink:#0f172a;--muted:#475569;--line:#cbd5e1;--paper:#f8fafc;--accent:#0f766e}
+html{scroll-behavior:smooth} body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.sans{font-family:ui-sans-system,system-ui,-apple-system,'Segoe UI',sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.eq{font-family:Georgia,serif;font-style:italic}
+table{border-collapse:collapse} th,td{border-bottom:1px solid #e2e8f0;padding:.55rem .6rem;text-align:right;white-space:nowrap}
+th{font-family:ui-sans-system,system-ui,sans-serif;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:#475569}
+td:first-child,th:first-child{text-align:left}
+input[type=range]{accent-color:#0f766e}

@@ -1,0 +1,22 @@
+{
+  "date_utc": "2026-12-21T11:25:28.075228+00:00",
+  "cpu_model": "AMD EPYC 9D25 126-Core Processor",
+  "logical_cores": 4,
+  "ram_gib_total": 7.81,
+  "os": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+  "kernel": "7.0.0-58-generic",
+  "python": "3.12.3",
+  "snapdragon_695_6gb": "Pending on-device run",
+  "torch": "2.16.0+cpu",
+  "onnxruntime": "1.32.0",
+  "transformers": "5.27.1",
+  "numpy": "2.5.5",
+  "threads": {
+    "torch": 4,
+    "ort_intra_op": 4,
+    "ort_inter_op": 1
+  },
+  "batch": 1,
+  "primary_input": "392x392",
+  "preprocessing": "squash resize to fixed square, /255, ImageNet mean/std (HF preprocessor values)"
+}

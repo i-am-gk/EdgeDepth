@@ -1,0 +1,34 @@
+# Model weights & caches — reproduced by ml_pipeline/export_models.py
+models/
+*.onnx
+*.tflite
+*.npz
+
+# Downloaded media — reproduced by data/fetch_data.py (see data/DATA_SOURCES.md)
+data/frames/
+data/video_frames/
+data/*.webm
+data/*.mp4
+
+# Generated rasters (SVG versions are committed; repo is text-only)
+results/assets/*.png
+docs/figures/*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Web
+web/node_modules/
+web/.next/
+web/next-env.d.ts
+
+# Flutter
+mobile_flutter/assets/models/*.onnx
+mobile_flutter/.dart_tool/
+mobile_flutter/build/
+mobile_flutter/android/local.properties
+mobile_flutter/.flutter-plugins-dependencies
+
+.DS_Store

@@ -1,0 +1,345 @@
+{
+  "note": "SVG wrappers embedding base64 WebP (text-only repo). Depth = relative inverse depth; gray asset is normalised [0,1] for canvas colourising.",
+  "scenes": [
+    {
+      "id": "00_living_room",
+      "assets": {
+        "rgb": "00_living_room_rgb.svg",
+        "depth_fp32_gray": "00_living_room_depth_fp32_gray.svg",
+        "depth_fp32_inferno": "00_living_room_depth_fp32_inferno.svg",
+        "depth_int8_inferno": "00_living_room_depth_int8_inferno.svg",
+        "error_fp32_int8": "00_living_room_error_fp32_int8.svg",
+        "hazard_overlay": "00_living_room_hazard_overlay.svg",
+        "depth_int8_gray": "00_living_room_depth_int8_gray.svg",
+        "error_fp32_int8_gray": "00_living_room_error_fp32_int8_gray.svg"
+      },
+      "hazard": {
+        "roi_y0_frac": 0.55,
+        "roi_x_frac": [
+          0.25,
+          0.75
+        ],
+        "percentile": 85.0,
+        "threshold_normalised": 0.8864991664886475,
+        "flagged_frac_of_roi": 0.15000576501787155,
+        "definition": "relative near-field heuristic on normalised inverse depth; not metric obstacle detection"
+      },
+      "error_mae": 0.006757174618542194,
+      "error_max": 0.23107287287712097,
+      "error_gray_vmax": 0.25
+    },
+    {
+      "id": "05_library",
+      "assets": {
+        "rgb": "05_library_rgb.svg",
+        "depth_fp32_gray": "05_library_depth_fp32_gray.svg",
+        "depth_fp32_inferno": "05_library_depth_fp32_inferno.svg",
+        "depth_int8_inferno": "05_library_depth_int8_inferno.svg",
+        "error_fp32_int8": "05_library_error_fp32_int8.svg",
+        "hazard_overlay": "05_library_hazard_overlay.svg",
+        "depth_int8_gray": "05_library_depth_int8_gray.svg",
+        "error_fp32_int8_gray": "05_library_error_fp32_int8_gray.svg"
+      },
+      "hazard": {
+        "roi_y0_frac": 0.55,
+        "roi_x_frac": [
+          0.25,
+          0.75
+        ],
+        "percentile": 85.0,
+        "threshold_normalised": 0.8620796203613281,
+        "flagged_frac_of_roi": 0.15000576501787155,
+        "definition": "relative near-field heuristic on normalised inverse depth; not metric obstacle detection"
+      },
+      "error_mae": 0.008644304238259792,
+      "error_max": 0.22407063841819763,
+      "error_gray_vmax": 0.25
+    },
+    {
+      "id": "06_street_pedestrians",
+      "assets": {
+        "rgb": "06_street_pedestrians_rgb.svg",
+        "depth_fp32_gray": "06_street_pedestrians_depth_fp32_gray.svg",
+        "depth_fp32_inferno": "06_street_pedestrians_depth_fp32_inferno.svg",
+        "depth_int8_inferno": "06_street_pedestrians_depth_int8_inferno.svg",
+        "error_fp32_int8": "06_street_pedestrians_error_fp32_int8.svg",
+        "hazard_overlay": "06_street_pedestrians_hazard_overlay.svg",
+        "depth_int8_gray": "06_street_pedestrians_depth_int8_gray.svg",
+        "error_fp32_int8_gray": "06_street_pedestrians_error_fp32_int8_gray.svg"
+      },
+      "hazard": {
+        "roi_y0_frac": 0.55,
+        "roi_x_frac": [
+          0.25,
+          0.75
+        ],
+        "percentile": 85.0,
+        "threshold_normalised": 0.7134590148925781,
+        "flagged_frac_of_roi": 0.15000576501787155,
+        "definition": "relative near-field heuristic on normalised inverse depth; not metric obstacle detection"
+      },
+      "error_mae": 0.008166424930095673,
+      "error_max": 0.4382510185241699,
+      "error_gray_vmax": 0.25
+    },
+    {
+      "id": "11_cafe_interior",
+      "assets": {
+        "rgb": "11_cafe_interior_rgb.svg",
+        "depth_fp32_gray": "11_cafe_interior_depth_fp32_gray.svg",
+        "depth_fp32_inferno": "11_cafe_interior_depth_fp32_inferno.svg",
+        "depth_int8_inferno": "11_cafe_interior_depth_int8_inferno.svg",
+        "error_fp32_int8": "11_cafe_interior_error_fp32_int8.svg",
+        "hazard_overlay": "11_cafe_interior_hazard_overlay.svg",
+        "depth_int8_gray": "11_cafe_interior_depth_int8_gray.svg",
+        "error_fp32_int8_gray": "11_cafe_interior_error_fp32_int8_gray.svg"
+      },
+      "hazard": {
+        "roi_y0_frac": 0.55,
+        "roi_x_frac": [
+          0.25,
+          0.75
+        ],
+        "percentile": 85.0,
+        "threshold_normalised": 0.5741687417030334,
+        "flagged_frac_of_roi": 0.15000576501787155,
+        "definition": "relative near-field heuristic on normalised inverse depth; not metric obstacle detection"
+      },
+      "error_mae": 0.01082477904856205,
+      "error_max": 0.21327939629554749,
+      "error_gray_vmax": 0.25
+    },
+    {
+      "id": "10_train_station",
+      "assets": {
+        "rgb": "10_train_station_rgb.svg",
+        "depth_fp32_gray": "10_train_station_depth_fp32_gray.svg",
+        "depth_fp32_inferno": "10_train_station_depth_fp32_inferno.svg",
+        "depth_int8_inferno": "10_train_station_depth_int8_inferno.svg",
+        "error_fp32_int8": "10_train_station_error_fp32_int8.svg",
+        "hazard_overlay": "10_train_station_hazard_overlay.svg",
+        "depth_int8_gray": "10_train_station_depth_int8_gray.svg",
+        "error_fp32_int8_gray": "10_train_station_error_fp32_int8_gray.svg"
+      },
+      "hazard": {
+        "roi_y0_frac": 0.55,
+        "roi_x_frac": [
+          0.25,
+          0.75
+        ],
+        "percentile": 85.0,
+        "threshold_normalised": 0.8679936528205872,
+        "flagged_frac_of_roi": 0.15000576501787155,
+        "definition": "relative near-field heuristic on normalised inverse depth; not metric obstacle detection"
+      },
+      "error_mae": 0.008964497596025467,
+      "error_max": 0.20759965479373932,
+      "error_gray_vmax": 0.25
+    },
+    {
+      "id": "08_park_path",
+      "assets": {
+        "rgb": "08_park_path_rgb.svg",
+        "depth_fp32_gray": "08_park_path_depth_fp32_gray.svg",
+        "depth_fp32_inferno": "08_park_path_depth_fp32_inferno.svg",
+        "depth_int8_inferno": "08_park_path_depth_int8_inferno.svg",
+        "error_fp32_int8": "08_park_path_error_fp32_int8.svg",
+        "hazard_overlay": "08_park_path_hazard_overlay.svg",
+        "depth_int8_gray": "08_park_path_depth_int8_gray.svg",
+        "error_fp32_int8_gray": "08_park_path_error_fp32_int8_gray.svg"
+      },
+      "hazard": {
+        "roi_y0_frac": 0.55,
+        "roi_x_frac": [
+          0.25,
+          0.75
+        ],
+        "percentile": 85.0,
+        "threshold_normalised": 0.43807849287986755,
+        "flagged_frac_of_roi": 0.15000576501787155,
+        "definition": "relative near-field heuristic on normalised inverse depth; not metric obstacle detection"
+      },
+      "error_mae": 0.01402643695473671,
+      "error_max": 0.3776003420352936,
+      "error_gray_vmax": 0.25
+    },
+    {
+      "id": "03_piccadilly_street",
+      "assets": {
+        "rgb": "03_piccadilly_street_rgb.svg",
+        "depth_fp32_gray": "03_piccadilly_street_depth_fp32_gray.svg",
+        "depth_fp32_inferno": "03_piccadilly_street_depth_fp32_inferno.svg",
+        "depth_int8_inferno": "03_piccadilly_street_depth_int8_inferno.svg",
+        "error_fp32_int8": "03_piccadilly_street_error_fp32_int8.svg",
+        "hazard_overlay": "03_piccadilly_street_hazard_overlay.svg",
+        "depth_int8_gray": "03_piccadilly_street_depth_int8_gray.svg",
+        "error_fp32_int8_gray": "03_piccadilly_street_error_fp32_int8_gray.svg"
+      },
+      "hazard": {
+        "roi_y0_frac": 0.55,
+        "roi_x_frac": [
+          0.25,
+          0.75
+        ],
+        "percentile": 85.0,
+        "threshold_normalised": 0.6757052540779114,
+        "flagged_frac_of_roi": 0.15000576501787155,
+        "definition": "relative near-field heuristic on normalised inverse depth; not metric obstacle detection"
+      },
+      "error_mae": 0.007176779210567474,
+      "error_max": 0.36426135897636414,
+      "error_gray_vmax": 0.25
+    },
+    {
+      "id": "09_market",
+      "assets": {
+        "rgb": "09_market_rgb.svg",
+        "depth_fp32_gray": "09_market_depth_fp32_gray.svg",
+        "depth_fp32_inferno": "09_market_depth_fp32_inferno.svg",
+        "depth_int8_inferno": "09_market_depth_int8_inferno.svg",
+        "error_fp32_int8": "09_market_error_fp32_int8.svg",
+        "hazard_overlay": "09_market_hazard_overlay.svg",
+        "depth_int8_gray": "09_market_depth_int8_gray.svg",
+        "error_fp32_int8_gray": "09_market_error_fp32_int8_gray.svg"
+      },
+      "hazard": {
+        "roi_y0_frac": 0.55,
+        "roi_x_frac": [
+          0.25,
+          0.75
+        ],
+        "percentile": 85.0,
+        "threshold_normalised": 0.842723548412323,
+        "flagged_frac_of_roi": 0.15000576501787155,
+        "definition": "relative near-field heuristic on normalised inverse depth; not metric obstacle detection"
+      },
+      "error_mae": 0.008772127330303192,
+      "error_max": 0.20899346470832825,
+      "error_gray_vmax": 0.25
+    }
+  ],
+  "temporal": [
+    {
+      "frame_index": 0,
+      "file": "temporal_000.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 4,
+      "file": "temporal_004.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 8,
+      "file": "temporal_008.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 12,
+      "file": "temporal_012.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 16,
+      "file": "temporal_016.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 20,
+      "file": "temporal_020.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 24,
+      "file": "temporal_024.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 28,
+      "file": "temporal_028.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 32,
+      "file": "temporal_032.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 36,
+      "file": "temporal_036.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 40,
+      "file": "temporal_040.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 44,
+      "file": "temporal_044.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 48,
+      "file": "temporal_048.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 52,
+      "file": "temporal_052.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 56,
+      "file": "temporal_056.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 60,
+      "file": "temporal_060.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 64,
+      "file": "temporal_064.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 68,
+      "file": "temporal_068.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 72,
+      "file": "temporal_072.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 76,
+      "file": "temporal_076.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 80,
+      "file": "temporal_080.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 84,
+      "file": "temporal_084.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 88,
+      "file": "temporal_088.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    },
+    {
+      "frame_index": 92,
+      "file": "temporal_092.svg",
+      "layout": "Raw | EMA alpha=0.4 | Adaptive EMA alpha=0.4 (black label bar on top of each panel)"
+    }
+  ],
+  "total_asset_bytes": 1248776,
+  "asset_count": 88
+}

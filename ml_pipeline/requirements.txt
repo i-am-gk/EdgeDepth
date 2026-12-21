@@ -1,0 +1,19 @@
+# Pinned from the actual venv used to produce results/*.json (2026-12-21).
+# Install torch first from the CPU index (see ml_pipeline/README.md):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0+cpu
+transformers==5.27.1
+onnx==1.24.0
+onnxruntime==1.32.0
+onnxconverter-common==1.16.0
+safetensors==0.8.0
+huggingface_hub==2.8.0
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+matplotlib==3.11.2
+Pillow==13.0.0
+scipy==1.18.1
+# Optional LiteRT conversion (see docs/export_notes.md): full install would
+# downgrade torch; these were installed --no-deps and conversion verified:
+# litert-torch==0.11.1, ai-edge-litert==2.5.0, litert-converter==0.7.0,
+# litert-quantizer==0.13.0, jax/jaxlib==0.12.2, torchao==0.18.0

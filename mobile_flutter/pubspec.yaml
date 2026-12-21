@@ -1,0 +1,37 @@
+name: edgedepth_mobile
+description: >-
+  EdgeDepth mobile companion: on-device monocular relative-depth inference
+  (Depth-Anything-V2-Small, ONNX) and a latency benchmark for the
+  Snapdragon 695 target phone. Outputs affine-invariant relative inverse
+  depth, not metric depth.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  # flutter_onnxruntime 1.10.0 requires Dart ^3.7.0 / Flutter >=3.3.0
+  # (verified against pub.dev on 2026-12-21).
+  sdk: ">=3.7.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # NOTE: there is no package named "onnxruntime_flutter" on pub.dev
+  # (verified 2026-12-21: the pub.dev API returns NoSuchKey for it).
+  # The maintained plugin is flutter_onnxruntime; 1.10.0 was the latest
+  # version on pub.dev when this scaffold was written.
+  flutter_onnxruntime: ^1.10.0
+  # Gallery + camera capture. Latest on pub.dev on 2026-12-21 was 1.2.4,
+  # which needs a very new Flutter; the wider ^1.1.2 constraint lets pub
+  # pick the newest release compatible with the installed Flutter SDK.
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    # Exported ONNX models are placed here locally and are NOT committed
+    # to git (see README.md). The directory itself is kept via .gitkeep.
+    - assets/models/

@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "cpu": "AMD EPYC 9D25 126-Core Processor",
+  "cores": 4,
+  "ram_gb": 7.81,
+  "os": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "packages": {
+    "torch": "2.16.0+cpu",
+    "onnxruntime": "1.32.0",
+    "transformers": "5.27.1",
+    "numpy": "2.5.5"
+  },
+  "snapdragon_695": {
+    "device": "Snapdragon 695 (6 GB RAM)",
+    "status": "Pending on-device run",
+    "latency_ms": null,
+    "fps": null
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "status": "complete",
+  "generated_at": "2026-12-21T11:25:28.075228+00:00",
+  "model": {
+    "name": "Depth-Anything-V2-Small",
+    "license": "Apache-2.0",
+    "output": "affine-invariant relative inverse depth (not metric metres); larger = nearer"
+  },
+  "fidelity_definition": "drift vs FP32 baseline on per-image min-max normalised [0,1] maps over 14 frames; not LiDAR ground truth. AbsRel = mean(|p-r|/(r+0.1)). SSIM = global single-window. Spearman on 20k-pixel subsample.",
+  "variants": [
+    {
+      "id": "onnx_fp32_392",
+      "label": "ONNX FP32 (baseline) · 392×392",
+      "format": "ONNX",
+      "precision": "FP32",
+      "size_mb": 99.129,
+      "compression_ratio": 1,
+      "latency_ms": {
+        "mean": 536.7531680333135,
+        "std": 100.61382652584503,
+        "p50": 512.8911674999017,
+        "p95": 693.2794176498192
+      },
+      "fps": 1.8630537452886262,
+      "fidelity": null
+    },
+    {
+      "id": "pytorch_fp32_392",
+      "label": "PyTorch FP32 · 392×392",
+      "format": "PyTorch",
+      "precision": "FP32",
+      "size_mb": 99.14,
+      "compression_ratio": 1,
+      "latency_ms": {
+        "mean": 963.4763246333932,
+        "std": 176.41777155120923,
+        "p50": 913.6702530001912,
+        "p95": 1289.7527409001214
+      },
+      "fps": 1.0379082229970769,
+      "fidelity": {
+        "mae": 3.806015896404374e-7,
+        "rmse": 5.614806101362817e-7,
+        "absrel": 7.903113523333668e-7,
+        "pearson": 0.9999999999990059,
+        "spearman": 0.9999999510649642,
+        "ssim": 0.9999999999975999,
+        "sobel_corr": 0.9999999999029174
+      }
+    },
+    {
+      "id": "onnx_fp16_392",
+      "label": "ONNX FP16 · 392×392",
+      "format": "ONNX",
+      "precision": "FP16",
+      "size_mb": 49.822,
+      "compression_ratio": 1.99,
+      "latency_ms": {
+        "mean": 609.8420643667092,
+        "std": 104.71580765274209,
+        "p50": 604.6640310000839,
+        "p95": 756.9463513999607
+      },
+      "fps": 1.6397688162728665,
+      "fidelity": {
+        "mae": 0.00018216350299692249,
+        "rmse": 0.00023407005924859853,
+        "absrel": 0.00047124083206271137,
+        "pearson": 0.9999997364584868,
+        "spearman": 0.9994344577761574,
+        "ssim": 0.9999995710269672,
+        "sobel_corr": 0.9999490140866943
+      }
+    },
+    {
+      "id": "onnx_int8_dynamic_392",
+      "label": "ONNX INT8 dynamic · 392×392",
+      "format": "ONNX",
+      "precision": "INT8",
+      "size_mb": 27.281,
+      "compression_ratio": 3.634,
+      "latency_ms": {
+        "mean": 865.9153342999767,
+        "std": 126.28247273003542,
+        "p50": 855.3584009996484,
+        "p95": 1053.117876050146
+      },
+      "fps": 1.1548473163469497,
+      "fidelity": {
+        "mae": 0.009525336448237682,
+        "rmse": 0.01420896488511646,
+        "absrel": 0.02371169299112579,
+        "pearson": 0.9984741318415394,
+        "spearman": 0.9960439337718239,
+        "ssim": 0.9981604528047235,
+        "sobel_corr": 0.9649795536121858
+      }
+    },
+    {
+      "id": "onnx_int8_static_qdq_392",
+      "label": "ONNX INT8 static QDQ · 392×392",
+      "format": "ONNX",
+      "precision": "INT8",
+      "size_mb": 27.349,
+      "compression_ratio": 3.625,
+      "latency_ms": {
+        "mean": 460.1952058999814,
+        "std": 75.17780608095072,
+        "p50": 456.42012649977914,
+        "p95": 583.0575875501381
+      },
+      "fps": 2.172990911637918,
+      "fidelity": {
+        "mae": 0.045860921638618594,
+        "rmse": 0.06090062800708312,
+        "absrel": 0.10630860240083581,
+        "pearson": 0.9813064856582082,
+        "spearman": 0.9716127393454246,
+        "ssim": 0.9696148831678517,
+        "sobel_corr": 0.8052355022154097
+      }
+    },
+    {
+      "id": "litert_fp32_392",
+      "label": "LiteRT FP32 · 392×392",
+      "format": "LiteRT",
+      "precision": "FP32",
+      "size_mb": 99.499,
+      "compression_ratio": 0.996,
+      "latency_ms": {
+        "mean": 303.2511911333283,
+        "std": 48.27560944245004,
+        "p50": 298.7930224999218,
+        "p95": 378.57197880002786
+      },
+      "fps": 3.297596280702941,
+      "fidelity": {
+        "mae": 4.546515735519635e-7,
+        "rmse": 6.332999033129866e-7,
+        "absrel": 0.0000010919579098288702,
+        "pearson": 0.9999999999985408,
+        "spearman": 0.999997909981209,
+        "ssim": 0.9999999999967872,
+        "sobel_corr": 0.999999999852825
+      }
+    },
+    {
+      "id": "onnx_fp32_518",
+      "label": "ONNX FP32 @518×518 · 518×518",
+      "format": "ONNX",
+      "precision": "FP32",
+      "size_mb": 99.129,
+      "compression_ratio": 1,
+      "latency_ms": {
+        "mean": 859.4676155332915,
+        "std": 137.35140680403873,
+        "p50": 804.9228790000598,
+        "p95": 1077.8914379002345
+      },
+      "fps": 1.1635109711254328,
+      "fidelity": null
+    }
+  ]
+}

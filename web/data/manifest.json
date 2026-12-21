@@ -1,0 +1,234 @@
+{
+  "status": "complete",
+  "scenes": [
+    {
+      "id": "00_living_room",
+      "title": "Living Room",
+      "description": "INT8-dynamic drift vs FP32 on this scene: MAE 0.0068, max 0.231 (normalised relative inverse depth). Error map scaled by fixed vmax 0.25.",
+      "rgb": "/assets/00_living_room_rgb.svg",
+      "depth_fp32": "/assets/00_living_room_depth_fp32_gray.svg",
+      "depth_int8": "/assets/00_living_room_depth_int8_gray.svg",
+      "error": "/assets/00_living_room_error_fp32_int8_gray.svg",
+      "hazard_roi": {
+        "x": 0.25,
+        "y": 0.55,
+        "w": 0.5,
+        "h": 0.44999999999999996,
+        "label": "near-field ROI (relative, p85)"
+      }
+    },
+    {
+      "id": "05_library",
+      "title": "Library",
+      "description": "INT8-dynamic drift vs FP32 on this scene: MAE 0.0086, max 0.224 (normalised relative inverse depth). Error map scaled by fixed vmax 0.25.",
+      "rgb": "/assets/05_library_rgb.svg",
+      "depth_fp32": "/assets/05_library_depth_fp32_gray.svg",
+      "depth_int8": "/assets/05_library_depth_int8_gray.svg",
+      "error": "/assets/05_library_error_fp32_int8_gray.svg",
+      "hazard_roi": {
+        "x": 0.25,
+        "y": 0.55,
+        "w": 0.5,
+        "h": 0.44999999999999996,
+        "label": "near-field ROI (relative, p85)"
+      }
+    },
+    {
+      "id": "06_street_pedestrians",
+      "title": "Street Pedestrians",
+      "description": "INT8-dynamic drift vs FP32 on this scene: MAE 0.0082, max 0.438 (normalised relative inverse depth). Error map scaled by fixed vmax 0.25.",
+      "rgb": "/assets/06_street_pedestrians_rgb.svg",
+      "depth_fp32": "/assets/06_street_pedestrians_depth_fp32_gray.svg",
+      "depth_int8": "/assets/06_street_pedestrians_depth_int8_gray.svg",
+      "error": "/assets/06_street_pedestrians_error_fp32_int8_gray.svg",
+      "hazard_roi": {
+        "x": 0.25,
+        "y": 0.55,
+        "w": 0.5,
+        "h": 0.44999999999999996,
+        "label": "near-field ROI (relative, p85)"
+      }
+    },
+    {
+      "id": "11_cafe_interior",
+      "title": "Cafe Interior",
+      "description": "INT8-dynamic drift vs FP32 on this scene: MAE 0.0108, max 0.213 (normalised relative inverse depth). Error map scaled by fixed vmax 0.25.",
+      "rgb": "/assets/11_cafe_interior_rgb.svg",
+      "depth_fp32": "/assets/11_cafe_interior_depth_fp32_gray.svg",
+      "depth_int8": "/assets/11_cafe_interior_depth_int8_gray.svg",
+      "error": "/assets/11_cafe_interior_error_fp32_int8_gray.svg",
+      "hazard_roi": {
+        "x": 0.25,
+        "y": 0.55,
+        "w": 0.5,
+        "h": 0.44999999999999996,
+        "label": "near-field ROI (relative, p85)"
+      }
+    },
+    {
+      "id": "10_train_station",
+      "title": "Train Station",
+      "description": "INT8-dynamic drift vs FP32 on this scene: MAE 0.0090, max 0.208 (normalised relative inverse depth). Error map scaled by fixed vmax 0.25.",
+      "rgb": "/assets/10_train_station_rgb.svg",
+      "depth_fp32": "/assets/10_train_station_depth_fp32_gray.svg",
+      "depth_int8": "/assets/10_train_station_depth_int8_gray.svg",
+      "error": "/assets/10_train_station_error_fp32_int8_gray.svg",
+      "hazard_roi": {
+        "x": 0.25,
+        "y": 0.55,
+        "w": 0.5,
+        "h": 0.44999999999999996,
+        "label": "near-field ROI (relative, p85)"
+      }
+    },
+    {
+      "id": "08_park_path",
+      "title": "Park Path",
+      "description": "INT8-dynamic drift vs FP32 on this scene: MAE 0.0140, max 0.378 (normalised relative inverse depth). Error map scaled by fixed vmax 0.25.",
+      "rgb": "/assets/08_park_path_rgb.svg",
+      "depth_fp32": "/assets/08_park_path_depth_fp32_gray.svg",
+      "depth_int8": "/assets/08_park_path_depth_int8_gray.svg",
+      "error": "/assets/08_park_path_error_fp32_int8_gray.svg",
+      "hazard_roi": {
+        "x": 0.25,
+        "y": 0.55,
+        "w": 0.5,
+        "h": 0.44999999999999996,
+        "label": "near-field ROI (relative, p85)"
+      }
+    },
+    {
+      "id": "03_piccadilly_street",
+      "title": "Piccadilly Street",
+      "description": "INT8-dynamic drift vs FP32 on this scene: MAE 0.0072, max 0.364 (normalised relative inverse depth). Error map scaled by fixed vmax 0.25.",
+      "rgb": "/assets/03_piccadilly_street_rgb.svg",
+      "depth_fp32": "/assets/03_piccadilly_street_depth_fp32_gray.svg",
+      "depth_int8": "/assets/03_piccadilly_street_depth_int8_gray.svg",
+      "error": "/assets/03_piccadilly_street_error_fp32_int8_gray.svg",
+      "hazard_roi": {
+        "x": 0.25,
+        "y": 0.55,
+        "w": 0.5,
+        "h": 0.44999999999999996,
+        "label": "near-field ROI (relative, p85)"
+      }
+    },
+    {
+      "id": "09_market",
+      "title": "Market",
+      "description": "INT8-dynamic drift vs FP32 on this scene: MAE 0.0088, max 0.209 (normalised relative inverse depth). Error map scaled by fixed vmax 0.25.",
+      "rgb": "/assets/09_market_rgb.svg",
+      "depth_fp32": "/assets/09_market_depth_fp32_gray.svg",
+      "depth_int8": "/assets/09_market_depth_int8_gray.svg",
+      "error": "/assets/09_market_error_fp32_int8_gray.svg",
+      "hazard_roi": {
+        "x": 0.25,
+        "y": 0.55,
+        "w": 0.5,
+        "h": 0.44999999999999996,
+        "label": "near-field ROI (relative, p85)"
+      }
+    }
+  ],
+  "temporal": {
+    "fps": 5,
+    "frames": [
+      {
+        "index": 0,
+        "composite": "/assets/temporal_000.svg"
+      },
+      {
+        "index": 4,
+        "composite": "/assets/temporal_004.svg"
+      },
+      {
+        "index": 8,
+        "composite": "/assets/temporal_008.svg"
+      },
+      {
+        "index": 12,
+        "composite": "/assets/temporal_012.svg"
+      },
+      {
+        "index": 16,
+        "composite": "/assets/temporal_016.svg"
+      },
+      {
+        "index": 20,
+        "composite": "/assets/temporal_020.svg"
+      },
+      {
+        "index": 24,
+        "composite": "/assets/temporal_024.svg"
+      },
+      {
+        "index": 28,
+        "composite": "/assets/temporal_028.svg"
+      },
+      {
+        "index": 32,
+        "composite": "/assets/temporal_032.svg"
+      },
+      {
+        "index": 36,
+        "composite": "/assets/temporal_036.svg"
+      },
+      {
+        "index": 40,
+        "composite": "/assets/temporal_040.svg"
+      },
+      {
+        "index": 44,
+        "composite": "/assets/temporal_044.svg"
+      },
+      {
+        "index": 48,
+        "composite": "/assets/temporal_048.svg"
+      },
+      {
+        "index": 52,
+        "composite": "/assets/temporal_052.svg"
+      },
+      {
+        "index": 56,
+        "composite": "/assets/temporal_056.svg"
+      },
+      {
+        "index": 60,
+        "composite": "/assets/temporal_060.svg"
+      },
+      {
+        "index": 64,
+        "composite": "/assets/temporal_064.svg"
+      },
+      {
+        "index": 68,
+        "composite": "/assets/temporal_068.svg"
+      },
+      {
+        "index": 72,
+        "composite": "/assets/temporal_072.svg"
+      },
+      {
+        "index": 76,
+        "composite": "/assets/temporal_076.svg"
+      },
+      {
+        "index": 80,
+        "composite": "/assets/temporal_080.svg"
+      },
+      {
+        "index": 84,
+        "composite": "/assets/temporal_084.svg"
+      },
+      {
+        "index": 88,
+        "composite": "/assets/temporal_088.svg"
+      },
+      {
+        "index": 92,
+        "composite": "/assets/temporal_092.svg"
+      }
+    ]
+  }
+}

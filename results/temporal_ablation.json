@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "frame_source": "video_frames (Wikimedia Commons video, see data/DATA_SOURCES.md)",
+  "n_frames": 96,
+  "input_size": 392,
+  "model": "depth_392_fp32.onnx",
+  "normalisation": "per-frame min-max to [0,1] before smoothing (limitation: normalisation jitter contributes to flicker)",
+  "adaptive_params": {
+    "tau": 0.05,
+    "k": 2.0,
+    "formula": "a_eff=clip(a+k*max(|D_t-S_prev|-tau,0),a,1)"
+  },
+  "metrics_definition": {
+    "flicker_l1": "mean over t of mean|D_t-D_{t-1}| (lower=smoother)",
+    "mae_vs_raw_lag_proxy": "mean |smoothed-raw| (lower=less lag)",
+    "temporal_ssim_global": "mean SSIM(D_t,D_{t-1}) global (higher=smoother)"
+  },
+  "results": {
+    "raw": {
+      "flicker_l1": 0.12038568717911437,
+      "mae_vs_raw_lag_proxy": 0.0,
+      "temporal_ssim_global": 0.7357401356970965
+    },
+    "ema_alpha_0.2": {
+      "flicker_l1": 0.02991947724813623,
+      "mae_vs_raw_lag_proxy": 0.1184312641072059,
+      "temporal_ssim_global": 0.9577257269257272
+    },
+    "adaptive_ema_alpha_0.2": {
+      "flicker_l1": 0.07146617671344117,
+      "mae_vs_raw_lag_proxy": 0.05213776937271843,
+      "temporal_ssim_global": 0.7924705800104962
+    },
+    "ema_alpha_0.4": {
+      "flicker_l1": 0.052429289902551426,
+      "mae_vs_raw_lag_proxy": 0.07782472719909979,
+      "temporal_ssim_global": 0.9149815869139523
+    },
+    "adaptive_ema_alpha_0.4": {
+      "flicker_l1": 0.08833522199513368,
+      "mae_vs_raw_lag_proxy": 0.031970722475091806,
+      "temporal_ssim_global": 0.7723529405444165
+    },
+    "ema_alpha_0.6": {
+      "flicker_l1": 0.07373699630895904,
+      "mae_vs_raw_lag_proxy": 0.04864593506493827,
+      "temporal_ssim_global": 0.8670970445823979
+    },
+    "adaptive_ema_alpha_0.6": {
+      "flicker_l1": 0.10348285272153702,
+      "mae_vs_raw_lag_proxy": 0.01582850110074144,
+      "temporal_ssim_global": 0.7529879117957459
+    },
+    "ema_alpha_0.8": {
+      "flicker_l1": 0.09539419540707848,
+      "mae_vs_raw_lag_proxy": 0.023600126467897012,
+      "temporal_ssim_global": 0.8080321115279799
+    },
+    "adaptive_ema_alpha_0.8": {
+      "flicker_l1": 0.1150770285704536,
+      "mae_vs_raw_lag_proxy": 0.004794515668313088,
+      "temporal_ssim_global": 0.7397046749618186
+    },
+    "ema_alpha_1.0": {
+      "flicker_l1": 0.12038568717911437,
+      "mae_vs_raw_lag_proxy": 0.0,
+      "temporal_ssim_global": 0.7357401356970965
+    },
+    "adaptive_ema_alpha_1.0": {
+      "flicker_l1": 0.12038568717911437,
+      "mae_vs_raw_lag_proxy": 0.0,
+      "temporal_ssim_global": 0.7357401356970965
+    }
+  },
+  "snapdragon_695_6gb": "Pending on-device run"
+}

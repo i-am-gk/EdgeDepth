@@ -1,0 +1,31 @@
+# Third-party attribution
+
+## Depth Anything V2 (Apache 2.0)
+
+EdgeDepth benchmarks the Depth-Anything-V2-Small model:
+
+- Checkpoint: `depth-anything/Depth-Anything-V2-Small-hf`
+  (https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf)
+- Paper: Yang, L. et al. (2024). *Depth Anything V2*. arXiv:2406.09414.
+- Licence: Apache License 2.0
+  (https://www.apache.org/licenses/LICENSE-2.0)
+
+Model weights are not redistributed in this repository; they are downloaded
+from Hugging Face by `ml_pipeline/export_models.py` and exported locally.
+Any exported/quantized artifacts derived from those weights remain subject
+to the Apache 2.0 licence and its attribution requirements.
+
+## Test imagery
+
+Still frames and the walking video are Wikimedia Commons works under
+CC BY, CC BY-SA or public-domain terms, itemised per file (file page,
+licence, author) in `data/DATA_SOURCES.md`. Derived depth/error
+visualisations in `results/assets/` and `docs/figures/` are based on those
+works and carry the same attribution obligations (share-alike where the
+source is CC BY-SA).
+
+## Software
+
+PyTorch, ONNX Runtime, LiteRT, Hugging Face transformers, Next.js, React,
+Tailwind CSS and Flutter are used under their respective open-source
+licences; see `ml_pipeline/requirements.txt` and `web/package.json`.

@@ -1,0 +1,104 @@
+{
+  "model_id": "depth-anything/Depth-Anything-V2-Small-hf",
+  "artifacts": {
+    "depth_392.tflite": {
+      "bytes": 99498592,
+      "mb": 99.499,
+      "sha256": "7928c080fc22c119fadb4613ae0056ab622e6b16cd91c4ba0f13057d83016233"
+    },
+    "depth_392_fp16.onnx": {
+      "bytes": 49821712,
+      "mb": 49.822,
+      "sha256": "38d0332bc2d5eb6d4925020a8c298c649271275fe14189eb269aca92872f324b"
+    },
+    "depth_392_fp32.onnx": {
+      "bytes": 99128919,
+      "mb": 99.129,
+      "sha256": "7e140058412374aa35d834efc29f83a27fe5300bdf65c668791900cc45fdb9ac"
+    },
+    "depth_392_int8_dyn.onnx": {
+      "bytes": 27281499,
+      "mb": 27.281,
+      "sha256": "46d72dafaf53f233876f212fad26708746f174ef0825069e4a68d64c78326b11"
+    },
+    "depth_392_int8_static.onnx": {
+      "bytes": 27348953,
+      "mb": 27.349,
+      "sha256": "17dab79a7bb2e12fa5745cfdb513beb4be1133e0894f883eb119dcd316879071"
+    },
+    "depth_518_fp32.onnx": {
+      "bytes": 99128919,
+      "mb": 99.129,
+      "sha256": "1d602ab0993b39d7a49c123e8db5d010375213bab6074855a690ea2adfe2e884"
+    }
+  },
+  "attempts": {
+    "onnx_fp32_392": {
+      "ok": true,
+      "shape": [
+        1,
+        392,
+        392
+      ],
+      "min": 0.16953766345977783,
+      "max": 7.508744239807129,
+      "mean": 2.0525617599487305,
+      "std": 2.0012991428375244
+    },
+    "onnx_fp16_392": {
+      "ok": true,
+      "shape": [
+        1,
+        392,
+        392
+      ],
+      "min": 0.1702880859375,
+      "max": 7.51171875,
+      "mean": 2.0534253120422363,
+      "std": 2.0021169185638428
+    },
+    "onnx_int8_dynamic_392": {
+      "ok": true,
+      "shape": [
+        1,
+        392,
+        392
+      ],
+      "min": 0.1200525313615799,
+      "max": 7.449674606323242,
+      "mean": 2.0045223236083984,
+      "std": 1.97190523147583
+    },
+    "onnx_int8_static_qdq_392": {
+      "ok": true,
+      "shape": [
+        1,
+        392,
+        392
+      ],
+      "min": 0.029446054250001907,
+      "max": 6.272009372711182,
+      "mean": 1.6409759521484375,
+      "std": 1.6582187414169312,
+      "pearson_vs_fp32_frame0": 0.9907445727059885
+    },
+    "onnx_fp32_518": {
+      "ok": true,
+      "shape": [
+        1,
+        518,
+        518
+      ],
+      "min": 0.08869397640228271,
+      "max": 9.46296501159668,
+      "mean": 2.6531553268432617,
+      "std": 2.696044445037842
+    },
+    "litert": {
+      "import_ok": true,
+      "verify_pearson_vs_fp32": 0.9999999999993907,
+      "converted": true,
+      "file": "depth_392.tflite"
+    }
+  }
+}
